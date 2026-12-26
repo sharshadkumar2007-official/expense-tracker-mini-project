@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 from agent import graph
 
 config = {"configurable": {"thread_id": "1"}, "recursion_limit": 10}
