@@ -7,7 +7,11 @@ authors = [
     { name = "Tantusetu Org", email = "hackathon.official.2529@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-google-genai>=4.6.1",
+    "langgraph>=1.3.6",
+]
 
 [project.scripts]
 mini-project = "mini_project:main"
